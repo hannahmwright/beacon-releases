@@ -3,6 +3,22 @@
     <channel>
         <title>Beacon</title>
         <item>
+            <title>1.0.70</title>
+            <pubDate>Sat, 28 Nov 2026 19:40:41 -0500</pubDate>
+            <sparkle:version>71</sparkle:version>
+            <sparkle:shortVersionString>1.0.70</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## What’s new
+
+- **Top Step time now goes to Roz.** Top Step moved from Quickbase to Roz, so approved Top Step time (including sub-clients billed through Top Step) is logged in Roz through its time API, as your own entries. **Send to Roz** logs a new entry and **Update in Roz** changes one Beacon already sent; sending again never logs the same time twice.
+- **Roz setup.** A client-app company's delivery card takes the Roz site URL and your Roz time API key, which is kept only in this Mac's Keychain. **Check key** asks Roz whose key it is without logging anything. Roz keys last 30 days; paste the new one there when you make it.
+- **Roz projects.** Each Top Step project has a **Roz project** picker that lists your Roz projects. Projects whose Roz name differs show both names, like "Supply Pro Bot / AI Services - CADE".
+- **Quickbase delivery is retired.** Beacon no longer writes to Top Step's Quickbase. Logs already sent there show "Sent to Quickbase" and are never sent to Roz as well.
+]]></description>
+            <enclosure url="https://github.com/hannahmwright/beacon-releases/releases/download/v1.0.70/Beacon-1.0.70.zip" length="24525936" type="application/octet-stream" sparkle:edSignature="DMguoX5fR6kTbQQsLpGUQD4Prfc0wN6iXaIqRCf6+M34qojjqgQV39+3owjIfLqxiI+zow5u1wZdPpr4DCVKDA=="/>
+        </item>
+        <item>
             <title>1.0.69</title>
             <pubDate>Fri, 20 Nov 2026 19:50:06 -0500</pubDate>
             <sparkle:version>70</sparkle:version>
@@ -130,23 +146,6 @@
 - A Capture-only Mac resends its evidence from October 12 on, one time, so the Reviewer Mac gets the T3 Code threads it missed. Use Analyze again on those days to include them.
 ]]></description>
             <enclosure url="https://github.com/hannahmwright/beacon-releases/releases/download/v1.0.61/Beacon-1.0.61.zip" length="24243462" type="application/octet-stream" sparkle:edSignature="lIw4hq9Nf5ldq/4Pe8cD5hGRa+VaJh1RaaAZw8XrkfAEsziectR8FV00GL2Cal33p9nQQkE0qvGresr0zgu7Cg=="/>
-        </item>
-        <item>
-            <title>1.0.60</title>
-            <pubDate>Fri, 23 Oct 2026 01:41:17 -0400</pubDate>
-            <sparkle:version>61</sparkle:version>
-            <sparkle:shortVersionString>1.0.60</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## What’s new
-
-- Rules are shared between your Macs. Add, edit, or delete a rule on one Mac and the other follows.
-- Rules are easier to manage. Each rule reads as a sentence and shows how often it matched recently, and rules that haven't matched in 90 days are marked Unused. Click a rule to edit it in a side panel, with a live preview of what it catches and a warning when another client's rule overlaps. Saves and deletions can be undone.
-- Companies → All rules lists every rule, and ⌘K finds rules too. Rules no longer appear in Settings.
-- New Code project rules send a T3 Code or Codex project to a client. Choose from a list of your projects.
-- Beacon reads T3 Code threads again. A T3 Code update in mid-October had hidden them from daily reviews.
-]]></description>
-            <enclosure url="https://github.com/hannahmwright/beacon-releases/releases/download/v1.0.60/Beacon-1.0.60.zip" length="24239174" type="application/octet-stream" sparkle:edSignature="Qm8fYLt/Q0IP0tWX5nsBnvRCfn7MtHHJNxL0Hn47DlcodlSZkvyZIolsJI2Qy2N41HRuypMVzmeh8zVeClSOBw=="/>
         </item>
     </channel>
 </rss>
