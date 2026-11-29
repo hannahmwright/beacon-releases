@@ -3,6 +3,20 @@
     <channel>
         <title>Beacon</title>
         <item>
+            <title>1.0.71</title>
+            <pubDate>Sat, 28 Nov 2026 20:10:39 -0500</pubDate>
+            <sparkle:version>72</sparkle:version>
+            <sparkle:shortVersionString>1.0.71</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## What’s new
+
+- **Analyze and send from any Mac.** On a Capture-only Mac, Day now has **Analyze on <your Reviewer Mac>**: it sends this Mac's evidence and has your Reviewer Mac analyze the day, and the proposals appear here when it's done. A log's **Send to Roz** works there too: it saves your changes and your Reviewer Mac sends them. Both show their progress live ("Waiting for Mac mini…", "Analyzing on Mac mini…", then the result or Roz's message).
+- Your always-on Mac can be the Reviewer while you review from your laptop or iPhone.
+]]></description>
+            <enclosure url="https://github.com/hannahmwright/beacon-releases/releases/download/v1.0.71/Beacon-1.0.71.zip" length="24564021" type="application/octet-stream" sparkle:edSignature="ZhP1wtpCbNaYzDyfUmDMiJNmMlF1aFcuTX9GsxNkaMjK1kXpN7cLz9gVO2jpqKvj3tODKUU350PXP63Ln0VnBQ=="/>
+        </item>
+        <item>
             <title>1.0.70</title>
             <pubDate>Sat, 28 Nov 2026 19:40:41 -0500</pubDate>
             <sparkle:version>71</sparkle:version>
@@ -133,19 +147,6 @@
 - Logins saved for the Beacon web portal (beacon.vervetechgroup.com) now fill in the app.
 ]]></description>
             <enclosure url="https://github.com/hannahmwright/beacon-releases/releases/download/v1.0.62/Beacon-1.0.62.zip" length="24251619" type="application/octet-stream" sparkle:edSignature="xIzTrgUy2WWLOyGkhrO2WgeLqlTIHYlrPlWb9Btp8WYUzwlz6sDley26VxImqyYcmcWAwAc/Pk5DS1JObQiMCw=="/>
-        </item>
-        <item>
-            <title>1.0.61</title>
-            <pubDate>Fri, 23 Oct 2026 15:14:37 -0400</pubDate>
-            <sparkle:version>62</sparkle:version>
-            <sparkle:shortVersionString>1.0.61</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## What’s new
-
-- A Capture-only Mac resends its evidence from October 12 on, one time, so the Reviewer Mac gets the T3 Code threads it missed. Use Analyze again on those days to include them.
-]]></description>
-            <enclosure url="https://github.com/hannahmwright/beacon-releases/releases/download/v1.0.61/Beacon-1.0.61.zip" length="24243462" type="application/octet-stream" sparkle:edSignature="lIw4hq9Nf5ldq/4Pe8cD5hGRa+VaJh1RaaAZw8XrkfAEsziectR8FV00GL2Cal33p9nQQkE0qvGresr0zgu7Cg=="/>
         </item>
     </channel>
 </rss>
