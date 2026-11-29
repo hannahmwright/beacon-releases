@@ -3,6 +3,20 @@
     <channel>
         <title>Beacon</title>
         <item>
+            <title>1.0.73</title>
+            <pubDate>Sat, 28 Nov 2026 23:28:40 -0500</pubDate>
+            <sparkle:version>74</sparkle:version>
+            <sparkle:shortVersionString>1.0.73</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## What’s new
+
+- **Reviews use the latest evidence from every Mac.** Before your Reviewer Mac analyzes a day, it asks your other Macs to send that day's evidence right then and waits briefly for them, instead of relying on their last hourly upload. A Mac that's asleep doesn't hold up the review.
+- Your Reviewer Mac checks for Analyze and Send requests a little more efficiently.
+]]></description>
+            <enclosure url="https://github.com/hannahmwright/beacon-releases/releases/download/v1.0.73/Beacon-1.0.73.zip" length="24601379" type="application/octet-stream" sparkle:edSignature="i6LqtNjuFfISfHq1ELGa9LYsYtxXIRDqgs0qYx/ZOcVB5RTNz2SSl2GiYmnBUOJERBLR6k2kuvb5yinD01amCg=="/>
+        </item>
+        <item>
             <title>1.0.72</title>
             <pubDate>Sat, 28 Nov 2026 21:45:18 -0500</pubDate>
             <sparkle:version>73</sparkle:version>
@@ -131,23 +145,6 @@
 - Beacon no longer signs you out when the server has a hiccup while restoring your session (for example right after an update). Only a session the server rejects is forgotten.
 ]]></description>
             <enclosure url="https://github.com/hannahmwright/beacon-releases/releases/download/v1.0.64/Beacon-1.0.64.zip" length="24352687" type="application/octet-stream" sparkle:edSignature="gVcOZeEqGmwfoIrwrRwulAijlBxFWDoVCYZPZom0VkwDQkvPeRI3O6qiK88ciRQh2/SNqkv784VYhIUPczynBg=="/>
-        </item>
-        <item>
-            <title>1.0.63</title>
-            <pubDate>Tue, 27 Oct 2026 22:05:03 -0400</pubDate>
-            <sparkle:version>64</sparkle:version>
-            <sparkle:shortVersionString>1.0.63</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## What’s new
-
-- Back and Forward: your mouse’s back/forward buttons, a two-finger swipe, or ⌘[ / ⌘] return to the screen you were just on (Go menu). In the Time calendar, ← / → still step days.
-- Day review shows every other day with proposals waiting, a Next day button once a day is done, Exclude for several proposals at once, and a Reviewed list where an exclusion can be restored.
-- Proposals show their full description, and the review header shows pending billable time and which Mac reviewed the day.
-- The proposal editor has a Billable switch and lists only the projects you’re assigned to that day.
-- Calendars mark days with proposals to review (blue dot) and past days not analyzed yet (amber ring): a week strip on Day, Week, Month, and the date picker.
-]]></description>
-            <enclosure url="https://github.com/hannahmwright/beacon-releases/releases/download/v1.0.63/Beacon-1.0.63.zip" length="24346290" type="application/octet-stream" sparkle:edSignature="2Gq+S4iJhlV6AK65h5wB1nISstLno+2DXrLjTVCswxlRGMy01Yp7vVwyb2vc8KrQUaSl0MxbObJKw9SJr6IEDA=="/>
         </item>
     </channel>
 </rss>
