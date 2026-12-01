@@ -3,6 +3,19 @@
     <channel>
         <title>Beacon</title>
         <item>
+            <title>1.0.74</title>
+            <pubDate>Tue, 01 Dec 2026 13:02:00 -0500</pubDate>
+            <sparkle:version>75</sparkle:version>
+            <sparkle:shortVersionString>1.0.74</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## What’s new
+
+- **Check against Roz.** On Top Step's Client app delivery card, "Check against Roz" has your Reviewer Mac read your Roz entries from the last 31 days and compare them with Beacon: entries moved to a different Roz project, different times, entries only in Roz, and Top Step time not in Roz yet. It only reads; nothing in Roz changes. Also on the iPhone under Time → To send.
+]]></description>
+            <enclosure url="https://github.com/hannahmwright/beacon-releases/releases/download/v1.0.74/Beacon-1.0.74.zip" length="24657031" type="application/octet-stream" sparkle:edSignature="4H81gkrxioK/FYiXxzaAsFLdLGc/cqwHCB2oieafH8RFRnDvHxPT3iKS+mNqJgiFmxkpe7R2W/NKt9NbMGYHCg=="/>
+        </item>
+        <item>
             <title>1.0.73</title>
             <pubDate>Sat, 28 Nov 2026 23:28:40 -0500</pubDate>
             <sparkle:version>74</sparkle:version>
@@ -130,21 +143,6 @@
 - “Ask to send”: ask another Mac to capture and send a day from this Mac or your iPhone. An awake, signed-in Capture-only Mac sends it right away.
 ]]></description>
             <enclosure url="https://github.com/hannahmwright/beacon-releases/releases/download/v1.0.65/Beacon-1.0.65.zip" length="24392380" type="application/octet-stream" sparkle:edSignature="vzat6Gna52wRfU5ngmu7CZL3QeabVAHw50pQmBbl3BhHaiSYWHyPgZQm8vpunVpeg8OW+fOt48QI9qOeL3I7Dw=="/>
-        </item>
-        <item>
-            <title>1.0.64</title>
-            <pubDate>Tue, 27 Oct 2026 22:33:03 -0400</pubDate>
-            <sparkle:version>65</sparkle:version>
-            <sparkle:shortVersionString>1.0.64</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## What’s new
-
-- On a Capture-only Mac, Day has “Send this Mac’s evidence”: it captures the day and sends it to your Reviewer Mac right away, and shows when it was last sent. The Reviewer still analyzes a day only once every Mac’s evidence is in.
-- Signing back in sends anything that piled up while signed out immediately.
-- Beacon no longer signs you out when the server has a hiccup while restoring your session (for example right after an update). Only a session the server rejects is forgotten.
-]]></description>
-            <enclosure url="https://github.com/hannahmwright/beacon-releases/releases/download/v1.0.64/Beacon-1.0.64.zip" length="24352687" type="application/octet-stream" sparkle:edSignature="gVcOZeEqGmwfoIrwrRwulAijlBxFWDoVCYZPZom0VkwDQkvPeRI3O6qiK88ciRQh2/SNqkv784VYhIUPczynBg=="/>
         </item>
     </channel>
 </rss>
