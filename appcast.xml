@@ -3,6 +3,19 @@
     <channel>
         <title>Beacon</title>
         <item>
+            <title>1.0.75</title>
+            <pubDate>Thu, 03 Dec 2026 17:31:17 -0500</pubDate>
+            <sparkle:version>76</sparkle:version>
+            <sparkle:shortVersionString>1.0.75</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## What’s new
+
+- **Calendar and Contacts permission works on every Mac.** Beacon can now ask macOS for Calendar and Contacts access on a Mac that hasn't granted it before (the request used to do nothing).
+]]></description>
+            <enclosure url="https://github.com/hannahmwright/beacon-releases/releases/download/v1.0.75/Beacon-1.0.75.zip" length="24657106" type="application/octet-stream" sparkle:edSignature="8+gj3ZsDaWOScKDSIAipXozpHOorSxTplBovPq+bZjIlOMNWUTdXrdO9sSyBzbREd8Wc8jFiEtbR+JAWUBVbDA=="/>
+        </item>
+        <item>
             <title>1.0.74</title>
             <pubDate>Tue, 01 Dec 2026 13:02:00 -0500</pubDate>
             <sparkle:version>75</sparkle:version>
@@ -129,20 +142,6 @@
 - The Dashboard tab is called Dashboard for everyone. Owners open on My Dashboard; finance admins open on Cash Flow and can also see the Owner Dashboard (the monthly goal and what’s ready to invoice).
 ]]></description>
             <enclosure url="https://github.com/hannahmwright/beacon-releases/releases/download/v1.0.66/Beacon-1.0.66.zip" length="24429504" type="application/octet-stream" sparkle:edSignature="eHvD9H3PqtVX8NWo2Jc0fqQEpUNRFBVtveXpmO9WY1F3pcbk/DmBcUHmbWVRLtTqXyGEMB1+9xtk6nodSFQ3Cw=="/>
-        </item>
-        <item>
-            <title>1.0.65</title>
-            <pubDate>Tue, 27 Oct 2026 23:16:25 -0400</pubDate>
-            <sparkle:version>66</sparkle:version>
-            <sparkle:shortVersionString>1.0.65</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## What’s new
-
-- A day that hasn’t been analyzed shows each Mac’s evidence: sent, still updating, capture problems, or not sent yet. Hover a not-analyzed day in Day’s week strip to see which Mac it’s waiting on.
-- “Ask to send”: ask another Mac to capture and send a day from this Mac or your iPhone. An awake, signed-in Capture-only Mac sends it right away.
-]]></description>
-            <enclosure url="https://github.com/hannahmwright/beacon-releases/releases/download/v1.0.65/Beacon-1.0.65.zip" length="24392380" type="application/octet-stream" sparkle:edSignature="vzat6Gna52wRfU5ngmu7CZL3QeabVAHw50pQmBbl3BhHaiSYWHyPgZQm8vpunVpeg8OW+fOt48QI9qOeL3I7Dw=="/>
         </item>
     </channel>
 </rss>
