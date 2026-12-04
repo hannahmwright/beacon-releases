@@ -3,6 +3,20 @@
     <channel>
         <title>Beacon</title>
         <item>
+            <title>1.0.76</title>
+            <pubDate>Thu, 03 Dec 2026 21:45:11 -0500</pubDate>
+            <sparkle:version>77</sparkle:version>
+            <sparkle:shortVersionString>1.0.76</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## What’s new
+
+- **Split with AI.** A long proposal can now be split into several focused time logs. Click **Split with AI** under a proposal (or right-click it), add an optional note for the AI, and your Reviewer Mac rereads the evidence in that block and suggests separate logs, each with its own description. They replace the original in To review, and nothing is logged until you approve each one. Works from the iPhone app too.
+- Beacon now also finds Codex when it's installed in `~/.local/bin`.
+]]></description>
+            <enclosure url="https://github.com/hannahmwright/beacon-releases/releases/download/v1.0.76/Beacon-1.0.76.zip" length="24704337" type="application/octet-stream" sparkle:edSignature="BzFrE4G3LtEDF1hPjgaFd2/4gizOAmCqWeoxPGB2+9TwkC2p6Bs64oVJpv+eJ7FrGHIEsH7X2f46MgjIGJKBAQ=="/>
+        </item>
+        <item>
             <title>1.0.75</title>
             <pubDate>Thu, 03 Dec 2026 17:31:17 -0500</pubDate>
             <sparkle:version>76</sparkle:version>
@@ -128,20 +142,6 @@
 - AI prompt lead-in: the daily review starts work that begins with a Codex or T3 Code conversation 5 minutes earlier, for writing the first prompt. It never overlaps earlier work. Turn it off or change the minutes in Settings → General → Billing defaults.
 ]]></description>
             <enclosure url="https://github.com/hannahmwright/beacon-releases/releases/download/v1.0.67/Beacon-1.0.67.zip" length="24439836" type="application/octet-stream" sparkle:edSignature="pAJDfxzdIi1r7uA91LoUXnm8AjIhl/fy9r8l6nMdTKHiqbh2+o/yUqV80PgdUFHU8dcGms/Zu9rPHrwejlUfBg=="/>
-        </item>
-        <item>
-            <title>1.0.66</title>
-            <pubDate>Tue, 27 Oct 2026 23:39:45 -0400</pubDate>
-            <sparkle:version>67</sparkle:version>
-            <sparkle:shortVersionString>1.0.66</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## What’s new
-
-- Month view: each day shows a color bar of the clients you worked on (hover a color to see the client and time), days tint deeper with billable hours, and a Week column totals each week’s billable time and revenue.
-- The Dashboard tab is called Dashboard for everyone. Owners open on My Dashboard; finance admins open on Cash Flow and can also see the Owner Dashboard (the monthly goal and what’s ready to invoice).
-]]></description>
-            <enclosure url="https://github.com/hannahmwright/beacon-releases/releases/download/v1.0.66/Beacon-1.0.66.zip" length="24429504" type="application/octet-stream" sparkle:edSignature="eHvD9H3PqtVX8NWo2Jc0fqQEpUNRFBVtveXpmO9WY1F3pcbk/DmBcUHmbWVRLtTqXyGEMB1+9xtk6nodSFQ3Cw=="/>
         </item>
     </channel>
 </rss>
